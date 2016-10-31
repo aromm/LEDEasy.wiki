@@ -19,27 +19,27 @@ practices of a language instead of weird "hacks."
 
 We have 6 weeks and this is my ideal plan:
 
-Week 1: Determine host language. Prototype and test language design ideas.
+**Week 1**: Determine host language. Prototype and test language design ideas.
 Deliverable: Prototype of language syntax. What host language I will use. 
 
-Week 2: Complete general language design. Implement some arduino/C for the semantics section (general functions I will 
+**Week 2**: Complete general language design. Implement some arduino/C for the semantics section (general functions I will 
 need). Begin representing a small portion of features in AST and Parser. I should have the LEDs and arduino by this point to 
 test with!!!
 Deliverable: A language that can take in very few LED actions and output them into arduino code. Perhaps just a single color
 
-Week 3: Continue to add features to the parser, AST, and semantics section equally. The idea is that the entire language 
+**Week 3**: Continue to add features to the parser, AST, and semantics section equally. The idea is that the entire language 
 will grow together instead of focusing on one aspect at a time.
 Deliverable: I imagine a few different features - rainbow, wave, cascade, singleColor - can be used to create arduino code.
 
-Week 4: Iterate: with new features thought out, create C code for semantics, create AST to represent it, create Parser to 
+**Week 4**: Iterate: with new features thought out, create C code for semantics, create AST to represent it, create Parser to 
 try and say it (close to all features if not all!). Additionally, I would like to have some basic user testing done here.
 Deliverable: New features to be applied to LEDs. Feedback from user testing.
 
-Week 5: Alter language design based on user feedback. Hopefully complete all features' semantics, parsing, and AST 
+**Week 5**: Alter language design based on user feedback. Hopefully complete all features' semantics, parsing, and AST 
 representation.
 Deliverable: Complete compiler DSL that takes in programs written in my language and outputs Arduino code!
 
-Week 6: Have the DSL compile, build, and upload directly to an arduino with no middle step. Package this all together!
+**Week 6**: Have the DSL compile, build, and upload directly to an arduino with no middle step. Package this all together!
 Deliverable: A complete DSL where you can plug in an Arduino, write some simple code, and sit back and enjoy the LED show 
 you design. Easy, right? 
 
