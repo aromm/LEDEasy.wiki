@@ -1,3 +1,10 @@
-Critique by: _replace with your name_
+Critique by: Jeb
 
-_replace with critique_
+It seems like you have a good start on the design side of things, especially some of the things we talked about regarding fluency, such as color ranges. I like the idea of working towards a minimum viable product, although I don't think I can pick out specific features of the ones you listed which I think are most important; unfortunately, I don't have the domain knowledge to decide. I will say that, since you're working towards an MVP, I think you should start with one or maybe two of the easiest-to-implement features. Once you have implemented a single feature all the way through the stack, you'll have two advantages:
+
+1. You'll have paid whatever fixed costs you need to pay regarding setting up the project, getting familiar with the environment, and so on. This means that adding new features on to what you have should be significantly easier in the future.
+2. You'll have a working prototype, which you can experiment with, show to potential users, and so on. This, it seems to me, would make it much easier to get a feel for how user-friendly your design really is. With that feedback, you could then decide whether to iterate on your design or to add new features.
+
+In the more immediate future, I would suggest getting a working parser and translator as soon as possible, even if you have to do it without any features. As mentioned above, this is about paying the fixed costs quickly and giving yourself an environment which makes it easy to design and add features. Like we talked about Monday, I found [this tutorial](https://enear.github.io/2016/03/31/parser-combinators/) to be very helpful for building the parser.
+
+In terms of connecting the different pieces (parser, translator, etc.), my plan, which you might also find useful, is to build each one separately, and then build a main function that links them together. This allows you to isolate each component for unit tests. And as long as the interface of each component remains consistent, you can change the internals of each as much as you like.
