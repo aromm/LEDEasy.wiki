@@ -27,3 +27,9 @@ color included, I think given the small amount of time we have left it would be 
 documentation and examples first. Once you have things set up so that a new user could get started
 installing the language, writing a program, and deploying it, and if you still have time left, then
 you could think about adding some more language features.
+
+Edit: Another helpful UX feature, in addition to documentation and examples, is error reporting. For
+example, what happens if the user tries to set the color to an invalid color (either a name that
+doesn't exist or rgb values outside [0, 255])? What happens if they use a custom effect that is
+undefined? Do they always get a clear and helpful error message? You may have already done this, but
+it's not something we've talked much about so I thought I'd mention it here.
